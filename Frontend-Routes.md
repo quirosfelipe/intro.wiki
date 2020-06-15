@@ -1,9 +1,17 @@
 * "/" - Splash/Landing Page​
 
-* "/portfolio" - (Once logged in) Dashboard - Portfolio Page​
+* "/signin" - Sign-in and sign-up forms
 
-* "/login" - Session Form​
+* "/shop" - Top-selling gear
 
-* "/signup" - Account Create Form
+* "/shop/microphones" - Microphones page
 
-* "/stocks/:stockSymbol" - Company Info Page
+* "/shop/recording" - Recording gear page
+
+* "/shop/keyboards" - Keyboards page
+
+* "/shop/basses" - Basses page
+
+* "/shop/guitars" - Guitars page
+
+* "/checkout" - Checkout page
