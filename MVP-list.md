@@ -1,23 +1,24 @@
 > Intro | Music Store recreates the concept of an online music store from a minimalist point of view. This lite online shop put together the main components of an e-commerce and give them life through a user-friendly interaction that allows for authentication, full shopping expirience and real checkout integration through the Stripe API.
 
-**1. User Authentication**
+**1. User Authentication**(06/05/20)
 * As a user, I want to be able to register for the site and log in, so that I can interact with the website.
 
-**2. Music Gear pages**
+**2. Music Gear pages**(06/08/20)
 * As a user, I want to be able to navigate within the page to look up for microphones, basses, guitars and recording gear.
 
-3. Top-selling page 
-* As a user, I want to have access to a top-selling gear page that include a collection of all categories.
+**3. Top-selling page**(06/09/20)
+* As a user, I want to have access to a top-selling gear page that includes a collection of all categories.
 
-1. Add items to cart
+**4. Add items to cart**(06/11/20)
 * As a user, I want to be able to add items to the shopping cart 
 
-1. Checkout page
+**5. Checkout page**(06/12/20)
 * As a user, I want to be able to access the checkout page where I can add/remove items and review the order before completing the purchase.
 
-1. Payment
+**6. Completing purchases**(06/13/20)
 * As a user, I want to be able to pay using any credit or debit card.
 
-7. Hosting on Heroku (05/24/20)
+**7. Hosting on Heroku (05/14/20)**
 Visit the site here.
-8. A production README (05/25/20)
+
+**8. A production README (05/14/20)**
