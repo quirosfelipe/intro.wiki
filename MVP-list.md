@@ -19,6 +19,6 @@
 * As a user, I want to be able to pay using any credit or debit card.
 
 **7. Hosting on Heroku (05/14/20)**
-Visit the site here.
+* Visit the site here.
 
 **8. A production README (05/14/20)**
