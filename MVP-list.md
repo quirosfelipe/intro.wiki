@@ -12,8 +12,8 @@
 **4. Add items to cart**(06/10/20)
 * As a user, I want to be able to add items to the shopping cart 
 
-**5. Update cart items**(06/11/20)
-* As a user, I want to be able to update (change qty. and delete) cart items.
+**5. View cart items**(06/11/20)
+* As a user, I want to be able to view the cart items from any page inside the app.
 
 **6. Checkout page**(06/12/20)
 * As a user, I want to be able to access the checkout page where I can add/remove items and review the order before completing the purchase.
