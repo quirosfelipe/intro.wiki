@@ -9,16 +9,19 @@
 **3. Top-selling page**(06/09/20)
 * As a user, I want to have access to a top-selling gear page that includes a collection of all categories.
 
-**4. Add items to cart**(06/11/20)
+**4. Add items to cart**(06/10/20)
 * As a user, I want to be able to add items to the shopping cart 
 
-**5. Checkout page**(06/12/20)
+**5. Update cart items**(06/11/20)
+* As a user, I want to be able to update (change qty. and delete) cart items.
+
+**6. Checkout page**(06/12/20)
 * As a user, I want to be able to access the checkout page where I can add/remove items and review the order before completing the purchase.
 
-**6. Completing purchases**(06/13/20)
+**7. Completing purchases**(06/13/20)
 * As a user, I want to be able to pay using any credit or debit card.
 
-**7. Hosting on Heroku (05/14/20)**
+**8. Hosting on Heroku (05/14/20)**
 * Visit the live site [here](https://intro-music-store.herokuapp.com/).
 
-**8. A production README (05/14/20)**
+**9. A production README (05/14/20)**
